@@ -1,0 +1,68 @@
+html, body {
+    font-family: 'arial' , sans-serif;
+    background-color: white;
+}
+/* ================================ */
+
+/*сдвинуть содержимое страницы на 
+высоту HEADERа, чтобы он его не закрывал*/
+.PageContent{   
+    margin-top: 70px;
+    background-color: var(--color-bg); 
+}
+
+
+/* ------------------------------- */
+/* Стили для верхней части страниц */
+.section_top{
+    margin-top: 70px;
+    /* ! это смещение вниз нужно, чтобы страница скользила под HAEDER */
+}
+.section_top_title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 26px;
+}
+
+
+.section_top h1 {
+    color: var(--color-site-black);
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    padding-top: 15px;
+}
+.section_top_title_text {
+font-size: 21px;
+text-align: center;
+font-weight: 700
+}
+/* -------------------------- */
+
+
+.contact_info {
+    color: var(--color-site-black);
+    text-align: center;
+}
+
+.blank-space {
+    width: 100%;
+    min-height: 13vh; 
+}
+
+.email, .phone, .address{
+    color: var(--color-site-black);
+    font-size: 21px;
+    margin-top: 5px;
+    font-weight: 700;
+}
+
+.email {
+    color: #0080ff;
+}
+.email-footer {
+    font-size: 16px;
+    color: #0080ff;
+}

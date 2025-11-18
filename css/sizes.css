@@ -1,0 +1,46 @@
+/* РАЗМЕРЫ */
+.sz12 {
+font-size: 12px;
+font-weight: 700;
+}
+.sz14 {
+font-size: 14px;
+font-weight: 700;
+}
+.sz16 {
+font-size: 16px;
+font-weight: 700;
+}
+.sz18 {
+font-size: 18px;
+font-weight: 700;
+}
+.sz20 {
+font-size: 20px;
+font-weight: 700;
+}
+.sz22 {
+font-size: 22px;
+font-weight: 700;
+}
+.sz24 {
+font-size: 24px;
+font-weight: 700;
+}
+.sz48 {
+font-size: 48px;
+}
+.sz55 {
+font-size: 55px;
+}
+
+/* ЦВЕТА */
+.clwhite {
+    color: lightgray;
+}
+.clblue {
+    color: #0080ff;
+}
+.clGoldenRod {
+    color: #b8860B;
+}
